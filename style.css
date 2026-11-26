@@ -1,0 +1,448 @@
+
+/* ==============================
+   GENERAL STYLING
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f7ff;
+    color: #26324b;
+    min-height: 100vh;
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+.header {
+    background: linear-gradient(135deg, #5146e5, #8173f5);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* ==============================
+   MAIN CONTAINER
+============================== */
+
+.container {
+    max-width: 1250px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.page-heading h1 {
+    font-size: 32px;
+    color: #28345c;
+    margin-bottom: 10px;
+}
+
+.page-heading p {
+    color: #74809b;
+    font-size: 15px;
+}
+
+/* ==============================
+   TWO COLUMN LAYOUT
+============================== */
+
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* ==============================
+   CARD DESIGN
+============================== */
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(50, 60, 100, 0.08);
+}
+
+.card h2 {
+    font-size: 21px;
+    margin-bottom: 10px;
+    color: #343f68;
+}
+
+.description {
+    color: #8992a9;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* ==============================
+   TEXT AREA
+============================== */
+
+textarea {
+    width: 100%;
+    height: 230px;
+    padding: 17px;
+    border: 2px solid #e1e6f3;
+    border-radius: 12px;
+    resize: vertical;
+    outline: none;
+    font-size: 14px;
+    font-family: inherit;
+    line-height: 1.7;
+    color: #34405e;
+    transition: 0.3s;
+}
+
+textarea:focus {
+    border-color: #7568ec;
+    box-shadow: 0 0 0 3px rgba(117, 104, 236, 0.1);
+}
+
+textarea::placeholder {
+    color: #a6aec1;
+}
+
+.hint {
+    color: #939bb0;
+    font-size: 12px;
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+/* ==============================
+   ERROR MESSAGE
+============================== */
+
+.error {
+    color: #e53935;
+    font-size: 13px;
+    margin-top: 12px;
+    font-weight: 600;
+    min-height: 18px;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+button {
+    border: none;
+    padding: 12px 17px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(50, 60, 100, 0.15);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+.check-btn {
+    background: #6255e7;
+    color: white;
+}
+
+.check-btn:hover {
+    background: #4b3dd1;
+}
+
+.sample-btn {
+    background: #e9f2ff;
+    color: #3474c7;
+}
+
+.sample-btn:hover {
+    background: #d8e8ff;
+}
+
+.clear-btn {
+    background: #fff0ef;
+    color: #df514d;
+}
+
+.clear-btn:hover {
+    background: #ffe0de;
+}
+
+/* ==============================
+   TIP BOX
+============================== */
+
+.tip-box {
+    margin-top: 30px;
+    padding: 17px;
+    background: #f0f3ff;
+    border-left: 4px solid #7163e9;
+    border-radius: 9px;
+}
+
+.tip-box strong {
+    color: #5146c9;
+    font-size: 14px;
+}
+
+.tip-box p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #737d9a;
+    margin-top: 7px;
+}
+
+/* ==============================
+   SCORE SECTION
+============================== */
+
+.score-section {
+    background: linear-gradient(135deg, #f0efff, #f4f7ff);
+    text-align: center;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 20px 0;
+}
+
+.score-circle {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    border: 8px solid #dcd8ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto auto 15px;
+    background: white;
+    color: #594bd7;
+}
+
+.score-circle span {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.score-circle small {
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.score-section h3 {
+    color: #5146c9;
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+
+.score-section p {
+    color: #8992a9;
+    font-size: 13px;
+}
+
+/* ==============================
+   PROGRESS BAR
+============================== */
+
+.progress-section {
+    margin: 25px 0;
+}
+
+.progress-heading {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.progress-bar {
+    height: 13px;
+    background: #e9eaf4;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #6255e7, #35c98a);
+    border-radius: 20px;
+    transition: width 1s ease;
+}
+
+/* ==============================
+   COMPONENT RESULTS
+============================== */
+
+.components-section {
+    margin-top: 25px;
+}
+
+.components-section h3,
+.suggestions-section h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #354064;
+}
+
+.component-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px;
+    margin-bottom: 10px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.detected {
+    background: #e8f8ef;
+    color: #21965a;
+    border-left: 4px solid #29b66d;
+}
+
+.missing {
+    background: #fff0ef;
+    color: #dc4848;
+    border-left: 4px solid #e65a5a;
+}
+
+.status {
+    font-size: 18px;
+}
+
+/* ==============================
+   SUGGESTIONS
+============================== */
+
+.suggestions-section {
+    margin-top: 28px;
+}
+
+.suggestion-item {
+    background: #fff9e9;
+    border-left: 4px solid #f0b83c;
+    padding: 13px;
+    border-radius: 9px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    color: #7d6836;
+    line-height: 1.6;
+}
+
+.success-message {
+    background: #e8f8ef;
+    color: #21965a;
+    padding: 15px;
+    border-radius: 9px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.initial-message {
+    background: #f5f6fb;
+    color: #929bb0;
+    padding: 17px;
+    border-radius: 9px;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    color: #8c94aa;
+    font-size: 13px;
+}
+
+/* ==============================
+   TABLET RESPONSIVENESS
+============================== */
+
+@media (max-width: 900px) {
+
+    .main-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        max-width: 700px;
+    }
+
+}
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+============================== */
+
+@media (max-width: 500px) {
+
+    .container {
+        padding: 25px 12px;
+    }
+
+    .page-heading h1 {
+        font-size: 25px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    textarea {
+        height: 200px;
+    }
+
+    .score-circle {
+        width: 100px;
+        height: 100px;
+    }
+
+}
